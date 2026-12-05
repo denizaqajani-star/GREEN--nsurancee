@@ -35,3 +35,28 @@ a,h1,h2,h3,.route-country,.step{transition:color .25s,text-shadow .25s,box-shado
 @media(max-height:760px) and (min-width:481px){.modal-inner{gap:8px;padding:16px 22px}.modal-heading{margin-top:4px;padding:7px}.modal-cover>div,.modal-countries{padding:6px}.modal-cover span{font-size:20px}.modal-countries p{margin:2px 0 0}}
 @media(max-width:480px){.modal-inner{padding:18px 12px;gap:10px}.modal-heading{margin:26px 0 0}.theme-toggle{width:36px;height:36px}}
 body,.service-card,.contact-section,.topbar,.insurance-modal{transition:background-color .35s,border-color .35s,box-shadow .35s}html.deep-dark{--bg:#020705;--panel:#07120d}html.deep-dark body{background:radial-gradient(ellipse at 75% 8%,#0a2114 0,transparent 35%),radial-gradient(ellipse at 10% 55%,#081912 0,transparent 40%),#020705}html.deep-dark .ambient{opacity:.06}html.deep-dark body::before{opacity:.55}html.deep-dark .service-card,html.deep-dark .contact-section,html.deep-dark .contact-card,html.deep-dark .step{background:linear-gradient(145deg,#0b1c13,#050c08)}html.deep-dark .insurance-modal{background:linear-gradient(145deg,#102b1b,#050e09 55%,#112b17)}html.deep-dark .theme-toggle{color:#d9f4b5;background:#ffffff10}
+/* Mobile Width Fix */
+@media screen and (max-width: 600px) {
+    html, body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+}
+/* Smooth Mobile Background */
+
+@media screen and (max-width: 600px) {
+body::before {
+    width: 100%;
+    inset: 0;
+    background: radial-gradient(
+        ellipse at 50% 30%,
+        rgba(35, 120, 65, 0.18),
+        transparent 75%
+    );
+}
+
+.ambient {
+    max-width: 100%;
+    filter: blur(80px);
+}
+}
