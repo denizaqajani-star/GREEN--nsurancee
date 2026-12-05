@@ -42,21 +42,18 @@ body,.service-card,.contact-section,.topbar,.insurance-modal{transition:backgrou
         overflow-x: hidden;
     }
 }
-/* Smooth Mobile Background */
+/* Mobile Background Fix */
 
 @media screen and (max-width: 600px) {
-body::before {
-    width: 100%;
-    inset: 0;
-    background: radial-gradient(
-        ellipse at 50% 30%,
-        rgba(35, 120, 65, 0.18),
-        transparent 75%
-    );
-}
 
-.ambient {
-    max-width: 100%;
-    filter: blur(80px);
-}
+    html, body {
+        width: 100%;
+        overflow-x: clip;
+    }
+
+    body::before,
+    .ambient {
+        display: none !important;
+    }
+
 }
