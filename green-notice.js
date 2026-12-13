@@ -1,0 +1,1 @@
+(()=>{const d=document.getElementById('brand-notice');if(!d||typeof d.showModal!=='function')return;const key='green-notice-v10';let seen=false;try{seen=sessionStorage.getItem(key)==='1'}catch(e){}if(seen)return;d.addEventListener('close',()=>{try{sessionStorage.setItem(key,'1')}catch(e){}});d.showModal();})();
